@@ -14,4 +14,10 @@
           <div class-"principal">
               <h2 class="titulo-centralizado">Sobre a Barbearia Alura</h2>
 
-               <p>localizada no coração da cidade a <strong>Barbearia Alura</strong
+               <p>localizada no coração da cidade a <strong>Barbearia Alura</strong> traz para o mercado o
+               que há de melhor para o seu cabelo e barba. Fundada em 2019,a Barbearia Alura já é destaque
+               na cidade e conquista novos clientes a cada dia.</p>
+            
+               <p id="missao"><em>Nossa missão é: <strong>"Proporcional auto-estima e qualidade de satisfação 
+               dos nossos clientes.</p>
+            </div>
